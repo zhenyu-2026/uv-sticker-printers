@@ -3,7 +3,7 @@
 **Site:** https://www.domeseal.eu.cc/  
 **Repo:** zhenyu-2026/uv-sticker-printers  
 **Audience:** English B2B overseas buyers (importers, distributors, label shops)  
-**Last reviewed:** 2026-11-30 (Asia/Shanghai)
+**Last reviewed:** 2026-12-02 (Asia/Shanghai)
 
 本文件是本站 Google 自然搜索关键词管理表。页面改文案时优先对照此表；每日 SEO 例程应检查页面是否仍对准主词，而不是天天大改版。
 
@@ -55,7 +55,7 @@ Footer may keep one light cross-link to the stickers site; do not sell stickers 
 | `#specs` / `#fob` | equipment notes / UV DTF sticker printer FOB quote | Spec table rows; `#fob` on the Quote before you pay card |
 | `#faq` | prices, training/parts, which UV-DTF lines | FAQ summaries + answers (also FAQPage JSON-LD) |
 | `#inquiry` / `#contact` | FOB quote, WhatsApp B2B | Form interest options, contact CTAs |
-| `#about` | Entity facts for GEO/AEO | Short citeable About / facts block |
+| `#about` / `#export` | Entity facts for GEO/AEO; China UV DTF printer export B2B | Short citeable About / facts block (`#export` on the Export fact) |
 
 Internal nav should keep: `#models`, `#why`, `#faq`, `#inquiry` (and `#about` when present).
 
@@ -74,6 +74,7 @@ Track impressions/clicks for:
 7. UV DTF printer spare parts  
 8. UV DTF printer training  
 9. UV DTF sticker printer FOB quote  
+10. China UV DTF printer export B2B  
 
 Also monitor branded/domain queries: `domeseal`, `www.domeseal.eu.cc`.
 
@@ -122,3 +123,4 @@ Goal: help generative / answer engines cite clear, factual sentences about **who
 - 2026-11-24: targeted UV DTF printer spare parts — FAQ answer → `#spare-parts` + tracked stickers cross-links (`?src=printer-about|printer-footer&via=seo-2026-11-24`).
 - 2026-11-26: targeted UV DTF printer training overseas — FAQ answer → `#training` + tracked stickers cross-links (`?src=printer-about|printer-footer&via=seo-2026-11-26`).
 - 2026-11-30: targeted UV DTF sticker printer FOB quote — FAQ answer → `#fob` + tracked stickers cross-links (`?src=printer-about|printer-footer&via=seo-2026-11-30`).
+- 2026-12-02: targeted China UV DTF printer export B2B — FAQ answer → `#export` + tracked stickers cross-links (`?src=printer-about|printer-footer&via=seo-2026-12-02`).
