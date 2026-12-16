@@ -3,7 +3,7 @@
 **Site:** https://www.domeseal.eu.cc/  
 **Repo:** zhenyu-2026/uv-sticker-printers  
 **Audience:** English B2B overseas buyers (importers, distributors, label shops)  
-**Last reviewed:** 2026-12-14 (Asia/Shanghai)
+**Last reviewed:** 2026-12-16 (Asia/Shanghai)
 
 本文件是本站 Google 自然搜索关键词管理表。页面改文案时优先对照此表；每日 SEO 例程应检查页面是否仍对准主词，而不是天天大改版。
 
@@ -131,3 +131,4 @@ Goal: help generative / answer engines cite clear, factual sentences about **who
 - 2026-12-08: targeted compact all-in-one UV DTF machine — FAQ answer → `#compact` + tracked stickers cross-links (`?src=printer-about|printer-footer&via=seo-2026-12-08`).
 - 2026-12-10: targeted UV DTF printer manufacturer for distributors — new About fact `#distributors` + FAQ “Are you a UV DTF printer manufacturer for distributors?” (FAQ → `#distributors`) + tracked stickers cross-links (`?src=printer-about|printer-footer&via=seo-2026-12-10`).
 - 2026-12-14: targeted UV sticker printer demo video — specs Demo row `#demo` + FAQ “Can I request a UV sticker printer demo video?” (FAQ → `#demo`) + tracked stickers cross-links (`?src=printer-about|printer-footer&via=seo-2026-12-14`).
+- 2026-12-16: targeted roll-to-roll UV DTF printer — #models-r2r card H3 now uses the keyword + short definition sentence; hero lead and About What link to #models-r2r; FAQ lines answer + FAQPage JSON-LD + roll-to-roll Product JSON-LD synced; tracked stickers cross-links (via=seo-2026-12-16). No off-page draft file.
